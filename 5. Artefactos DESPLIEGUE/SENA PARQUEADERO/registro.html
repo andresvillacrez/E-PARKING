@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Registro</title>
+<link rel="stylesheet" href="https://unpkg.com/tailwindcss@2.2.19/dist/tailwind.min.css">
+</head>
+
+<body class="bg-gray-100">
+
+<header class="bg-blue-900 text-white p-4">
+<div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center">
+
+<h1 class="text-2xl font-bold mb-3 md:mb-0">e-Parking</h1>
+
+<nav class="flex flex-wrap justify-center gap-4">
+<a href="index.html">Inicio</a>
+<a href="login.html">Login</a>
+<a href="registro.html">Registro</a>
+</nav>
+
+</div>
+</header>
+
+<main class="flex items-center justify-center min-h-screen">
+
+<form action="login.html" class="bg-white p-8 rounded shadow w-full max-w-lg">
+
+<h2 class="text-2xl font-bold mb-6 text-center">Registro de Usuario</h2>
+
+<input type="text" placeholder="Nombres" class="w-full p-3 border mb-4 rounded" required>
+
+<input type="text" placeholder="Apellidos" class="w-full p-3 border mb-4 rounded" required>
+
+<input type="text" placeholder="Cédula" class="w-full p-3 border mb-4 rounded" required>
+
+<input type="email" placeholder="Correo" class="w-full p-3 border mb-4 rounded" required>
+
+<input type="password" placeholder="Contraseña" class="w-full p-3 border mb-4 rounded" required>
+
+<select class="w-full p-3 border mb-4 rounded">
+<option>Tipo de usuario</option>
+<option>Administrador</option>
+<option>Cliente</option>
+</select>
+
+<div class="flex gap-4">
+
+<button class="w-full bg-blue-900 text-white p-3 rounded">
+Registrarse
+</button>
+
+<a href="index.html" class="w-full bg-gray-500 text-white p-3 rounded text-center">
+Volver
+</a>
+
+</div>
+
+</form>
+
+</main>
+
+</body>
+</html>
+```

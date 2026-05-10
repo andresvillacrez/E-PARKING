@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dashboard</title>
+<link rel="stylesheet" href="https://unpkg.com/tailwindcss@2.2.19/dist/tailwind.min.css">
+</head>
+
+<body class="bg-gray-100">
+
+<header class="bg-blue-900 text-white p-4">
+<div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center">
+
+<h1 class="text-2xl font-bold mb-3 md:mb-0">e-Parking</h1>
+
+<nav class="flex flex-wrap justify-center gap-4">
+<a href="dashboard.html">Panel</a>
+<a href="vehiculos.html">Vehículos</a>
+<a href="index.html">Salir</a>
+</nav>
+
+</div>
+</header>
+
+<main class="p-8">
+
+<h2 class="text-2xl font-bold mb-6">Panel Principal</h2>
+
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+<div class="bg-white p-6 rounded shadow">
+<h3>Espacios libres</h3>
+<p class="text-3xl">25</p>
+</div>
+
+<div class="bg-white p-6 rounded shadow">
+<h3>Reservas activas</h3>
+<p class="text-3xl">12</p>
+</div>
+
+<div class="bg-white p-6 rounded shadow">
+<h3>Usuarios</h3>
+<p class="text-3xl">48</p>
+</div>
+
+</div>
+
+<div class="bg-white p-6 rounded shadow">
+<h3>Vehículos registrados</h3>
+<p class="text-3xl">35</p>
+</div>
+<div class="mt-8 flex gap-4">
+<a href="vehiculos.html" class="bg-blue-900 text-white px-4 py-2 rounded">
+Registrar vehículo
+</a>
+</div>
+
+</main>
+
+</body>
+</html>

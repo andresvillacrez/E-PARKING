@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>E-Parking - Crear Cuenta</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <nav>
+    <h1><span style="font-size: 1.2em;">🅿</span> E-Parking</h1>
+  </nav>
+  <main>
+    <div class="vista activa" id="vista-registro">
+      <h2>Crear tu cuenta</h2>
+      <div class="mensaje error" id="error-registro"></div>
+      <div class="mensaje exito" id="exito-registro"></div>
+      <div class="campo">
+        <label for="reg-nombre">Nombre completo</label>
+        <input type="text" id="reg-nombre" placeholder="Juan Pérez" />
+      </div>
+      <div class="campo">
+        <label for="reg-email">Correo electrónico</label>
+        <input type="email" id="reg-email" placeholder="correo@ejemplo.com" />
+      </div>
+      <div class="campo">
+        <label for="reg-placa">Placa del vehículo</label>
+        <input type="text" id="reg-placa" placeholder="ABC-123" maxlength="7" />
+      </div>
+      <div class="campo">
+        <label for="reg-pass">Contraseña</label>
+        <input type="password" id="reg-pass" placeholder="Mínimo 6 caracteres" />
+      </div>
+      <div class="campo">
+        <label for="reg-pass2">Confirmar contraseña</label>
+        <input type="password" id="reg-pass2" placeholder="Repite tu contraseña" />
+      </div>
+      <button class="btn" id="btn-register">Crear mi cuenta</button>
+      <a href="index.html" class="btn btn-secundario"
+        style="text-align: center; text-decoration: none; display: block;">Volver al inicio</a>
+    </div>
+  </main>
+</body>
+
+</html>
